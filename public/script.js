@@ -77,3 +77,33 @@ else {
     console.log("O terceiro item possui apenas um genêro!");
 }
 
+console.log("Lista de titulos:");
+
+for (let i = 0; i< catalogo.length; i++){
+    console.log((catalago[i]).titulo);
+}
+
+let somaNotas =0;
+let quantidadeFilmes = 0;
+let quantidadeSeries = 0;
+let naoAssistidos = 0;
+
+for (let i = 0; i <catalogo.length; i++) {
+    somaNotas += catalago[i].nota;
+
+    if (catalogo[i].tipo === "filme"){
+        quantidadeFilmes++
+    }
+    if (catalogo[i].tipo === "serie"){
+        quantidadeSeries++
+    }
+    if (catalogo[i].assistido === false){
+        naoAssistidos++;
+    }
+}
+
+let mediaNotas = somaNotas / catalogo. length;
+
+console.log("Média geral das notas:");
+console.log(mediaNotas.toFixed(2));
+
