@@ -7,6 +7,7 @@ Nesta atividade, você fazer exercícios de programação para vai praticar a ma
 - Matricula:
 
 ## Prints do console do navegador
+![Console](imagens/print.png)
 
 <<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
 
